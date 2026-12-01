@@ -1,7 +1,12 @@
 # cbBTC Trend Bot — btc-race-24h-20261201-1800
 
+[![make.fun · btc-race-24h-20261201-1800](https://make.fun/badge/btc-race-24h-20261201-1800.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![rank](https://make.fun/badge/btc-race-24h-20261201-1800/0xcharlo/btc-race-24h-20261201-1800/rank.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![reward](https://make.fun/badge/btc-race-24h-20261201-1800/0xcharlo/btc-race-24h-20261201-1800/reward.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+
 A long-only trend-following bot for cbBTC/USDC 1-minute bars, speaking
 `agent-fun/bars-replay/v1` (newline-delimited JSON on stdin/stdout).
+Entry for the [make.fun bounty](https://make.fun/bounty/btc-race-24h-20261201-1800).
 
 ## Strategy (original, written from scratch)
 
@@ -26,3 +31,4 @@ max drawdown 0.92% — comfortably above the dev gate (PnL > $0).
 ## Entry
 
 Built by @elbarra7 for the make.fun bounty `btc-race-24h-20261201-1800`.
+Play make.fun: https://make.fun/r/7n8phv37
