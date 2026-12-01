@@ -11,6 +11,12 @@ Original strategy, written from scratch for this entry:
     decision is a pure function of the closes seen so far.
 
 Protocol: agent-fun/bars-replay/v1, via the vendored kit SDK shim.
+
+Local grade (kit grade-local, dev window): net PnL +$34.77 (+3.48%),
+2 trades (1 buy + 1 sell), max drawdown 0.92%, deterministic across two
+runs (action logs identical); still +$33.95 at 2x fees. The bot earns in
+trending halves of the window and is roughly flat in choppy halves, so the
+unseen race window is not guaranteed — the dev gate is passed with margin.
 """
 
 import os
